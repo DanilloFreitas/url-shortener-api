@@ -1,0 +1,12 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+/queries/
+
+/dataSources/
+/dataSources.local.xml
+
+/httpRequests/
+
+/target/
